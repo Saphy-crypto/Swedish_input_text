@@ -41,11 +41,20 @@ The random seed is set to 42.
 - Optimizer: AdamW
 - Loss function: Mean squared error
 
-## Initial Evaluation
+## Evaluation Results
 
-- Spearman correlation: 0.0645
-- ROC-AUC: 0.5483
-- Mean absolute error: 0.2958
+The model was evaluated using AI Sweden's official
+evaluation script on 120 test examples.
+
+| Metric | Result |
+|---|---:|
+| Spearman correlation | 0.064 |
+| ROC-AUC | 0.548 |
+| Execution time | 11.2 seconds |
+| Samples per minute | 644 |
+
+The execution time includes model loading.
+Evaluation was performed in Google Colab.
 
 ## Limitations
 
